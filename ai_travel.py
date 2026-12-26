@@ -53,8 +53,8 @@ if st.button("Get Travel Plan"):
                 ("human", "Find travel options from {source} to {destination} along with estimated costs.")
             ])
 
-            # Initialize the Google GenAI chat model (no API key in constructor, it reads from env variable)
-            chat_model = ChatGoogleGenerativeAI(api_key="AIzaSyDLQ_21-2FgM1-qsKaFI7sfWCC8YdE9qtM", model="gemini-2.0-flash-exp")
+            # Reads GOOGLE_API_KEY from the environment
+            chat_model = ChatGoogleGenerativeAI(model="gemini-3.8-flash")
 
             # Define parser to parse output as plain text
             parser = StrOutputParser()
